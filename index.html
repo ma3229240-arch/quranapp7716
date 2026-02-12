@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق القرآن</title>
+    <script src="https:                                                
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            direction: rtl;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>مرحبًا بك في تطبيق القرآن الكريم</h1>
+    <button id="btn">افتح القرآن</button>
+
+    <script>
+        const btn = document.getElementById('btn');
+        btn.addEventListener('click', () => {
+            Telegram.WebApp.sendData('فتح القرآن');
+        });
+
+        Telegram.WebApp.ready();
+    </script>
+</body>
+</html>
